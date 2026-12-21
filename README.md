@@ -1,4 +1,4 @@
-# 🐶🐱 Dogs vs. Cats Image Classification Using CNN
+# Image Classification Using CNN
 
 ## 📌 Project Overview
 
